@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: "Libre Baskerville", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --color-navy: #132235;
+  --color-navy-soft: #1d314b;
+  --color-gold: #b08b57;
+  --color-gold-soft: #d9c2a1;
+  --color-ivory: #f7f3eb;
+  --color-paper: #fffdfa;
+  --color-slate: #566377;
+  --color-slate-deep: #334155;
+  --color-line: rgba(19, 34, 53, 0.12);
+
+  --shadow-soft: 0 24px 50px rgba(19, 34, 53, 0.08);
+  --shadow-card: 0 16px 34px rgba(19, 34, 53, 0.06);
+  --shadow-panel: 0 30px 60px rgba(8, 15, 27, 0.16);
+}
+
+html,
+body {
+  @apply m-0 bg-[var(--color-ivory)] p-0 font-sans text-[var(--color-slate-deep)] antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(176, 139, 87, 0.08), transparent 28%),
+    linear-gradient(180deg, #f9f5ee 0%, #f7f3eb 100%);
+}
+
+a {
+  @apply transition-colors duration-200;
+}
+
+button {
+  @apply cursor-pointer;
+}
+
+::selection {
+  background: rgba(176, 139, 87, 0.22);
+  color: var(--color-navy);
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-[74rem] px-5 sm:px-6 lg:px-8;
+}
+
+.section-space {
+  @apply py-18 md:py-24;
+}
+
+.section-tint {
+  background: linear-gradient(180deg, rgba(255, 253, 250, 0.94) 0%, rgba(244, 238, 227, 0.9) 100%);
+}
+
+.section-dark {
+  background: linear-gradient(180deg, #132235 0%, #0d1828 100%);
+}
+
+.panel-border {
+  border: 1px solid var(--color-line);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
